@@ -1,0 +1,29 @@
+# Local environments
+.venv/
+.claude/
+.cursor/
+.agents/
+
+# Runtime data and generated assets
+data/
+frontend2/data/
+frontend2/dist/
+frontend2/node_modules/
+
+# Python cache
+**/__pycache__/
+**/*.pyc
+
+# Logs
+*.log
+logs/
+
+# Trellis local/runtime files
+.trellis/.current-task
+.trellis/.developer
+.trellis/.template-hashes.json
+.trellis/tasks/
+.trellis/workspace/
+
+# OS / editor
+.DS_Store
